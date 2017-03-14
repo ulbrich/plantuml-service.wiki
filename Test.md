@@ -1,5 +1,34 @@
 Welcome to the plantuml-service wiki!
 
+<img src='https://g.gravizo.com/svg?
+@startuml;
+
+actor User;
+participant "First Class" as A;
+participant "Second Class" as B;
+participant "Last Class" as C;
+
+User -> A: DoWork;
+activate A;
+
+A -> B: Create Request;
+activate B;
+
+B -> C: DoWork;
+activate C;
+
+C --> B: WorkDone;
+destroy C;
+
+B --> A: Request Created;
+deactivate B;
+
+A --> User: Done;
+deactivate A;
+
+@enduml
+'>
+
 ![MyModel](http://localhost:8080/plantuml/png?source=Hans%20-%3E%20John%20%3A%20Hallo%0AJohn%20-%3E%20Carla%20%3A%20Hi%0ACarla%20-%3E%20Hans)
 
 ![MyModel](http://localhost:8080/plantuml/png?source=
