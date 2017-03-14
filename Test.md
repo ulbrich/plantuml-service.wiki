@@ -7,5 +7,3 @@ Hans -> John : Hallo
 John -> Carla : Hi
 Carla -> Hans : Ola!
 )
-
-![](![MyModel](http://localhost:8080/plantuml/png?source= Hans -> John : Hallo John -> Carla : Hi Carla -> Hans : Ola! ))
